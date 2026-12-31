@@ -21,7 +21,7 @@ zenbones for [wraith](https://github.com/erdajt/wraith).
 
 ## use it
 
-`/theme` in wraith lists it: enter installs and uses it. or declare it in `init.lua` and choose it in `config.yaml`:
+wraith brings it with [themes.wraith](https://github.com/erdajt/themes.wraith), so `/theme` lists it without this package. for a copy of your own declare it in `init.lua` and choose it in `config.yaml`:
 
 ```lua
 require("shroud").setup({
