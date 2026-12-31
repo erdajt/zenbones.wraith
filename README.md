@@ -27,7 +27,7 @@ the configuration wraith starts with has this line. add it to the list in your o
 { "erdajt/zenbones.wraith" }
 ```
 
-`/theme zenbones` uses it. every theme is one file in `colors`, and wraith reads only the one in use.
+`/theme zenbones` uses it. every theme is one file in `colors`, and a start reads only the one in use.
 
 ## colors
 
